@@ -6,11 +6,13 @@ Even though smartphones are ubiquitous, their use is often narrowly conceptualiz
 
 Thinking more specifically about games and play, similar regimes of attention are emphasized. From the often-repeated need for flow @csikszentmihalyi_finding_1997 in game design (e.g. @sweetser_gameflow_2005), to game feel @swink_game_2009, to immersion models @calleja_-game_2011 or the indie argument for juicy games @jonasson_gdc_2012: all foreground a model of interaction that highlights responsiveness, short timescales, feedback as positive reinforcement, de-contextualization and concentration as aesthetic goals. When considering mobile game design, ideas on gameplay and usability heuristics for design evaluation @korhonen_playability_2006 echo this kind of attention regime and aesthetic models. Therefore, I aimed to explore a design space that escapes and surrounds these criteria.
 
-![Maybe something else?](https://raw.github.com/enricllagostera/shellphone/master/Docs/mobile-gameplay-heuristics.png)
+![Maybe something else?](https://github.com/enricllagostera/shellphone/blob/master/Docs/mobile-heuristics.gif?raw=true)
 
 I drew from ideas of gardening (in particular the non-colonial type) as a game design direction @kreminski_gardening_2018. I have worked in a similar design space before (in both Bonsai Worlds and Coralina), but I quite like the concepts Kreminski brings forward: de-centering players, games as parallel worlds, infinite play, and finally, that **relationships take time**.
 
 **shellphone** explores a different kind of bounded and open-ended player agency. It does not fit in the "zero-player game" idea as presented in @bjork_zero-player_2012, as it is not a setup-only, AI-controlled, solved or hypothetical game. It is closer to an idea of "idle game" and I think this is a very legitimate and knowledge-building space (in opposition to positions like @purkiss_study_2015), specially in how it can explore ambiguity @gaver_ambiguity_2003. In the more interesting idle games players have to actively frame their agency and this negotiation is part of the game's design.
+
+![Maybe idle games are more?](https://github.com/enricllagostera/shellphone/blob/master/Docs/idle-games.gif?raw=true)
 
 ### On sensors and time
 
@@ -26,7 +28,7 @@ Thinking from a game design perspective, I approached sensors in shellphone as a
 
 Below are some extracts of my [log notes](https://enricllagostera.github.io/how-not-to-use-a-phone/), showing some of the evolution of the project during its development. From the first sketches, the idea of a translucent or clear shell covering the phone screen and blocking access to the touchscreen took shape.
 
-![Initial ideation](https://raw.github.com/enricllagostera/shellphone/master/Docs/shellphone-first-concept.jpg)
+![Initial ideation](https://github.com/enricllagostera/shellphone/blob/master/Docs/shellphone-first-concept.jpg?raw=true)
 
 ### Basic flow develops
 
@@ -54,7 +56,7 @@ The haptic feedback was also accompanied by lighting effects around the edges of
 
 > [2019-02-02] For brainstorming this, I decided to do a small exercise by making a few cards with 1) different inputs and changes in state and 2) different impacts that could show the consequence of an action. From these, I’ll then come up with the details of the short-term and long-term feedbacks involved. Here are some examples of these couplings, with inputs on the left and outputs to the right.
 
-![Mapping ideations](https://raw.github.com/enricllagostera/shellphone/master/Docs/mapping.png)
+![Mapping ideations](https://github.com/enricllagostera/shellphone/master/Docs/mapping.png?raw=true)
 
 ### On casing [2019-02-23]
 
