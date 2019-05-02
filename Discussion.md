@@ -4,9 +4,9 @@ From the start, it's important for me to state that my goal with the overarching
 
 Even though smartphones are ubiquitous, their use is often narrowly conceptualized from a task-oriented perspective: they are tools for specific goals, which quickly shift, but are hyper-focused while happening. Messaging with others, browsing websites, checking maps, playing games. The concept of microinteractions in digital design @saffer_microinteractions_2014 and its accompanying emphasis on single-use highly polished experiences is an example of this model of human-computer interactions. Attention flows from user to device and back again as a form of bonding and reassurance, establishing specific regimes.
 
-Thinking more specifically about games and play, similar regimes of attention are emphasized. From the often-repeated need for flow @csikszentmihalyi_finding_1997 in game design (e.g. @sweetser_gameflow_2005), to game feel @swink_game_2009, to immersion models @calleja_-game_2011 or the indie argument for juicy games @jonasson_gdc_2012: all foreground a model of interaction that highlights responsiveness, short timescales, feedback as positive reinforcement, de-contextualization and concentration as aesthetic goals. When considering mobile game design, ideas on gameplay and usability heuristics @korhonen_playability_2006 for evaluation echo this kind of attention regime and aesthetic model.
+Thinking more specifically about games and play, similar regimes of attention are emphasized. From the often-repeated need for flow @csikszentmihalyi_finding_1997 in game design (e.g. @sweetser_gameflow_2005), to game feel @swink_game_2009, to immersion models @calleja_-game_2011 or the indie argument for juicy games @jonasson_gdc_2012: all foreground a model of interaction that highlights responsiveness, short timescales, feedback as positive reinforcement, de-contextualization and concentration as aesthetic goals. When considering mobile game design, ideas on gameplay and usability heuristics @korhonen_playability_2006 for evaluation echo this kind of attention regime and aesthetic models.
 
-![Maybe something else?](https://github.com/enricllagostera/shellphone/blob/master/Docs/mobile-heuristics.gif?raw=true)
+![Maybe something else?](https://raw.github.com/enricllagostera/shellphone/master/Docs/mobile-heuristics.gif)
 
 I drew from ideas of gardening (in particular the non-colonial type) as a game design direction @kreminski_gardening_2018. I have worked in a similar design space before (in both Bonsai Worlds and Coralina), but I quite like the concepts Kreminski brings forward: de-centering players, games as parallel worlds, infinite play, and finally, that relationships take time.
 
@@ -16,7 +16,7 @@ shellphone explores a different kind of bounded and open-ended player agency. It
 
 ### On sensors and time
 
-One particular aspect that I wanted to try out in shellphone is the idea of using phone sensors against the grain of their dominant or immediate use in that micro loop of game feel or microinteractions. Longer timescales of input and continuous sensor use is common in the context of tracking technologies embedded in smartphones: GPS and localization tracking, step counters, fitness trackers. Many of these technologies are also deeply linked to surveillance and data collection integrated into capitalist flows of accumulation and platformization @srnicek_platform_2017. 
+One particular aspect that I wanted to try out in shellphone is the idea of using phone sensors against the grain of their dominant or immediate use in that micro loop of game feel or microinteractions. Longer timescales of input and continuous sensor use is common in the context of tracking technologies embedded in smartphones: GPS and localization tracking, step counters, fitness trackers. Many of these technologies are also deeply linked to surveillance and data collection integrated into capitalist flows of accumulation and platformization @srnicek_platform_2017.
 
 I am interested in how apps like Haven take the sensors on phones in an attempt to reverse the balance of power in such processes:
 
@@ -50,7 +50,7 @@ Then, I worked on creating a basic vibration-based mode of feedback. It is limit
 
 The haptic feedback was also accompanied by lighting effects around the edges of the screen, which gives the phone a glowing character, similar to bioluminescent deep water fish and jellyfish.
 
-![Pulse](https://raw.github.com/enricllagostera/shellphone/master/Docs/pulse.gif)
+![Pulse](https://github.com/enricllagostera/shellphone/blob/master/Docs/pulse.gif?raw=true)
 
 ### Ideating mapping and feedback
 
