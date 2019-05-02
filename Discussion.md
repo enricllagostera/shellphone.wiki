@@ -4,21 +4,19 @@ From the start, it's important for me to state that my goal with the overarching
 
 Even though smartphones are ubiquitous, their use is often narrowly conceptualized from a task-oriented perspective: they are tools for specific goals, which quickly shift, but are hyper-focused while happening. Messaging with others, browsing websites, checking maps, playing games. The concept of microinteractions in digital design @saffer_microinteractions_2014 and its accompanying emphasis on single-use highly polished experiences is an example of this model of human-computer interactions. Attention flows from user to device and back again as a form of bonding and reassurance, establishing specific regimes.
 
-Thinking more specifically about games and play, similar regimes of attention are emphasized. From the often-repeated need for flow @csikszentmihalyi_finding_1997 in game design (e.g. @sweetser_gameflow_2005), to game feel @swink_game_2009, to immersion models @calleja_-game_2011 or the indie argument for juicy games @jonasson_gdc_2012: all foreground a model of interaction that highlights responsiveness, short timescales, feedback as positive reinforcement, de-contextualization and concentration as aesthetic goals. When considering mobile game design, ideas on gameplay and usability heuristics @korhonen_playability_2006 for evaluation echo this kind of attention regime and aesthetic models.
+Thinking more specifically about games and play, similar regimes of attention are emphasized. From the often-repeated need for flow @csikszentmihalyi_finding_1997 in game design (e.g. @sweetser_gameflow_2005), to game feel @swink_game_2009, to immersion models @calleja_-game_2011 or the indie argument for juicy games @jonasson_gdc_2012: all foreground a model of interaction that highlights responsiveness, short timescales, feedback as positive reinforcement, de-contextualization and concentration as aesthetic goals. When considering mobile game design, ideas on gameplay and usability heuristics for design evaluation @korhonen_playability_2006 echo this kind of attention regime and aesthetic models. Therefore, I aimed to explore a design space that escapes and surrounds these criteria.
 
-![Maybe something else?](https://raw.github.com/enricllagostera/shellphone/master/Docs/mobile-heuristics.gif)
+![Maybe something else?](https://raw.github.com/enricllagostera/shellphone/master/Docs/mobile-gameplay-heuristics.png)
 
 I drew from ideas of gardening (in particular the non-colonial type) as a game design direction @kreminski_gardening_2018. I have worked in a similar design space before (in both Bonsai Worlds and Coralina), but I quite like the concepts Kreminski brings forward: de-centering players, games as parallel worlds, infinite play, and finally, that **relationships take time**.
 
-shellphone explores a different kind of bounded and open-ended player agency. It does not fit in the "zero-player game" idea as presented in @bjork_zero-player_2012, as it is not a setup-only, AI-controlled, solved or hypothetical game. It is closer to an idea of "idle game" and I think this is a very legitimate and knowledge-building space (in opposition to positions like @purkiss_study_2015), specially in how it can explore ambiguity @gaver_ambiguity_2003. In the more interesting idle games players have to actively frame their agency and this negotiation is part of the game's design.
-
-![Maybe not?](https://raw.githubusercontent.com/enricllagostera/shellphone/master/Docs/idle-games.gif)
+**shellphone** explores a different kind of bounded and open-ended player agency. It does not fit in the "zero-player game" idea as presented in @bjork_zero-player_2012, as it is not a setup-only, AI-controlled, solved or hypothetical game. It is closer to an idea of "idle game" and I think this is a very legitimate and knowledge-building space (in opposition to positions like @purkiss_study_2015), specially in how it can explore ambiguity @gaver_ambiguity_2003. In the more interesting idle games players have to actively frame their agency and this negotiation is part of the game's design.
 
 ### On sensors and time
 
 One particular aspect that I wanted to try out in shellphone is the idea of using phone sensors against the grain of their dominant or immediate use in that micro loop of game feel or microinteractions. Longer timescales of input and continuous sensor use is common in the context of tracking technologies embedded in smartphones: GPS and localization tracking, step counters, fitness trackers. Many of these technologies are also deeply linked to surveillance and data collection integrated into capitalist flows of accumulation and platformization @srnicek_platform_2017.
 
-I am interested in how apps like Haven take the sensors on phones in an attempt to reverse the balance of power in such processes:
+I am interested in how apps like [Haven](https://play.google.com/store/apps/details?id=org.havenapp.main&hl=en) take the sensors on phones in an attempt to reverse the balance of power in such processes:
 
 > It (Haven) is an Android application that leverages on-device sensors to provide monitoring and protection of physical spaces. Haven turns any Android phone into a motion, sound, vibration and light detector, watching for unexpected guests and unwanted intruders. We designed Haven for investigative journalists, human rights defenders, and people at risk of forced disappearance to create a new kind of herd immunity. @guardian_project_haven_2019  
 
@@ -67,16 +65,28 @@ After that round of work in the casing, I came to know more about hand-moldable 
 ## References
 
 Staffan Björk and Jesper Juul. 2012. Zero-Player Games Or: What We Talk about When We Talk about Players. 13.
+
 Gordon Calleja. 2011. In-game: from immersion to incorporation. MIT Press, Cambridge, Mass.
+
 Mihaly Csikszentmihalyi. 1997. Finding flow: the psychology of engagement with  everyday life. BasicBooks, New York.
+
 William W. Gaver, Jacob Beaver, and Steve Benford. 2003. Ambiguity As a Resource for Design. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI ’03), 233–240. https://doi.org/10.1145/642611.642653
+
 Guardian Project. 2019. Haven: Keep Watch (BETA) – Apps on Google Play. Retrieved May 2, 2019 from https://play.google.com/store/apps/details?id=org.havenapp.main&hl=en_CA
+
 Lars Hallnäs and Johan Redström. 2001. Slow Technology – Designing for Reflection. Personal Ubiquitous Comput. 5, 3: 201–212. https://doi.org/10.1007/PL00000019
+
 Martin Jonasson and Petri Purho. 2012. GDC Vault - Juice It or Lose It. Retrieved May 1, 2019 from https://www.gdcvault.com/play/1016487/Juice-It-or-Lose
+
 Hannu Korhonen and Elina M. I. Koivisto. 2006. Playability heuristics for mobile games. In Proceedings of the 8th conference on Human-computer interaction with mobile devices and services - MobileHCI ’06, 9. https://doi.org/10.1145/1152215.115221811
+
 Max Kreminski. 2018. gardening games zine. itch.io. Retrieved May 1, 2019 from https://mkremins.itch.io/gardening-games-zine
+
 Blair Purkiss and Imran Khaliq. 2015. A study of interaction in idle games & perceptions on the definition of a game. In 2015 IEEE Games Entertainment Media Conference (GEM), 1–6. https://doi.org/10.1109/GEM.2015.7377233
+
 Dan Saffer. 2014. Microinteractions: designing with details. O’Reilly, Beijing. 
 Nick Srnicek. 2017. Platform Capitalism. John Wiley & Sons.
+
 Penelope Sweetser and Peta Wyeth. 2005. GameFlow: a model for evaluating player enjoyment in games. Computers in Entertainment 3, 3: 3. https://doi.org/10.1145/1077246.1077253
+
 Steve Swink. 2009. Game feel: a game designer’s guide to virtual sensation. Morgan Kaufmann Publishers/Elsevier, Amsterdam ; Boston.
